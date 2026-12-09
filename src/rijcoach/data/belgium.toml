@@ -1,0 +1,78 @@
+# Belgian road code (Wegcode / Code de la route) themes the coach checks.
+# Plain-language summaries for learning, not legal text. Always verify at https://wegcode.be
+# Each theme: id, title, rule (what the code expects), look_for (what is visible in a frame).
+
+country = "Belgium"
+source = "https://wegcode.be"
+
+[[themes]]
+id = "priority_right"
+title = "Priority to the right"
+rule = "At a junction with no priority signs or lights, traffic coming from your right has priority, even from a small side street and even if it is stopped."
+look_for = "Junctions without triangle, stop or priority-road signs; vehicles approaching or waiting on the right."
+
+[[themes]]
+id = "priority_signs"
+title = "Priority and give-way signs"
+rule = "An inverted triangle means give way; a STOP sign means a full stop at the line, then give way; a yellow diamond means you are on a priority road; a cancelled diamond means it ends."
+look_for = "Triangle (give way), octagonal STOP, yellow diamond, priority-at-next-junction sign, stop or give-way lines on the road."
+
+[[themes]]
+id = "traffic_lights"
+title = "Traffic lights"
+rule = "Red means stop at the line. Amber means stop unless you are so close that you can no longer stop safely. A flashing amber light means proceed with care and follow the signs or priority to the right."
+look_for = "Signal heads, their colour, stop line position, extra arrows."
+
+[[themes]]
+id = "speed_zones"
+title = "Speed limits and zones"
+rule = "Follow posted limits. Zone 30 and school zones are common, and much of Brussels is 30 km/h by default. Built-up area signs change the default limit; limits outside built-up areas differ by region."
+look_for = "Speed signs, zone 30 or school zone entry and exit signs, built-up area name signs, speed bumps."
+
+[[themes]]
+id = "pedestrians"
+title = "Pedestrian crossings"
+rule = "Give way to pedestrians who are on a zebra crossing or clearly about to step onto it. Approach crossings at a speed that lets you stop. Do not overtake near a crossing."
+look_for = "Zebra stripes, pedestrians at the kerb or on the crossing, crossing signs."
+
+[[themes]]
+id = "cyclists"
+title = "Cyclists and vulnerable road users"
+rule = "Keep a safe sideways distance when passing cyclists (at least 1 m in built-up areas, 1.5 m outside). When turning, give way to cyclists going straight on a cycle lane or path."
+look_for = "Cyclists, cycle lanes and paths, bike boxes at lights, scooters, people on mobility devices."
+
+[[themes]]
+id = "roundabouts"
+title = "Roundabouts"
+rule = "Traffic already on a roundabout has priority when it is signed as a roundabout. Signal right before your exit, and watch for cyclists and pedestrians at entries and exits."
+look_for = "Roundabout sign with circular arrows, give-way markings at entry, vehicles on the ring, exit position."
+
+[[themes]]
+id = "trams_buses"
+title = "Trams and buses"
+rule = "Trams generally have priority. Do not drive on tram-only lanes. Let buses pull out from a stop in built-up areas when it is safe."
+look_for = "Tram tracks and trams, bus stops, bus or tram lane markings."
+
+[[themes]]
+id = "lane_position"
+title = "Lane position and keeping right"
+rule = "Keep as far right as practical, use the correct lane for your direction early, and do not cross solid lines."
+look_for = "Lane markings, arrows on the road, solid and dashed lines, the car's position in the lane."
+
+[[themes]]
+id = "following_distance"
+title = "Following distance"
+rule = "Keep a safe gap to the vehicle ahead, at least two seconds, more in rain or poor visibility."
+look_for = "Distance to the vehicle ahead across consecutive frames."
+
+[[themes]]
+id = "overtaking"
+title = "Overtaking"
+rule = "Overtake on the left, only when the road ahead is clear and visible, never at pedestrian crossings or where a sign or solid line forbids it."
+look_for = "No-overtaking signs, solid centre lines, oncoming traffic, junctions and crossings ahead."
+
+[[themes]]
+id = "parking_stopping"
+title = "Stopping and parking"
+rule = "Do not stop or park on crossings, cycle lanes, near junctions or where signs or yellow markings forbid it."
+look_for = "No-parking and no-stopping signs, yellow kerb markings, parked position relative to crossings and junctions."
